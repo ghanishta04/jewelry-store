@@ -1,4 +1,5 @@
-Jewelry Store Web Application
+Twinkele Trinkets (Jewelry Store) Web Application
+
 <img width="1357" height="689" alt="image" src="https://github.com/user-attachments/assets/6a2d32d2-e27f-49aa-84a7-823c669a880d" />
 
 
